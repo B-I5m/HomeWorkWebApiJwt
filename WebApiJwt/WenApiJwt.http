@@ -1,0 +1,6 @@
+@WenApiJwt_HostAddress = http://localhost:5185
+
+GET {{WenApiJwt_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
